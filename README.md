@@ -1,9 +1,11 @@
 # Biliup App
 
+> [!IMPORTANT]
+> **许可证迁移公告：** 本项目已将有权重新授权的代码迁移至 [MIT + No Capture（MITNC-1.1）](LICENSE)。历史发布版本及现有第三方贡献的原有授权与版权不受影响。如对迁移范围有异议，或希望明确保留自己贡献的原有许可证，欢迎提交 Issue。
+
 ![Version](https://img.shields.io/badge/version-1.4.2-blue)
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey)
-![License-MIT](https://img.shields.io/badge/license-MIT-green)
-![License-Apache2.0](https://img.shields.io/badge/license-Apache2.0-green)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
 
 基于 Tauri 2、Vue 3 和 Rust 的 B 站视频上传桌面应用，使用 [biliup](https://github.com/biliup/biliup) 作为上传核心库，支持多账号、批量上传、投稿模板、稿件管理和合集管理。
 
@@ -135,7 +137,9 @@ cargo check --manifest-path src-tauri/Cargo.toml
 
 ## 许可证
 
-本项目采用 [MIT](LICENSE-MIT) 或 [Apache-2.0](LICENSE-APACHE) 双许可证，可任选其一使用。
+本项目当前采用 [MIT + No Capture（MITNC-1.1）](LICENSE) 许可发布维护者有权重新授权的代码。既有第三方贡献继续保留其原始授权与版权声明，详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)；历史发布版本仍受原许可证管理。这些声明不是新 MITNC 代码的项目级可选授权。
+
+除非另有明确约定，本次迁移后新提交的贡献采用 MITNC-1.1。已有贡献不会因本公告自动改变授权。
 
 请遵守 B 站社区规则，尊重内容版权。
 
